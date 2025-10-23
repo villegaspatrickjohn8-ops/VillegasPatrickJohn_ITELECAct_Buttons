@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Exercise 3: Implementing Text Controls -->
+
+        <!-- Step 1: TextView for instructions -->
+        <TextView
+            android:id="@+id/tvInstructions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EXERCISE 3: Text Input, Suggestions, and Dropdowns"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <!-- Step 2: EditText for user input -->
+        <EditText
+            android:id="@+id/etUserInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Step 2: Enter text here (EditText)"
+            android:inputType="text" />
+
+        <!-- Step 3: AutoCompleteTextView with sample suggestions -->
+        <AutoCompleteTextView
+            android:id="@+id/actvCountries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Step 3: Start typing for country suggestions..." />
+
+        <!-- Step 4: Spinner with 5 sample options (Dropdown) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 4: Select an option from the Spinner:"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"/>
+        <Spinner
+            android:id="@+id/spinnerOptions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:spinnerMode="dropdown"
+            android:padding="8dp"
+            android:background="@drawable/spinner_background"
+            style="@style/Widget.AppCompat.Spinner.DropDown"/>
+
+        <!-- Divider for clarity between exercises -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Exercise 4: Working with Button Controls -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EXERCISE 4: Button Controls &amp; Event Handlers"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <!-- Step 1 (a): Standard Button -->
+        <Button
+            android:id="@+id/btnStandard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Step 1: Standard Button - Click Me" />
+
+        <!-- Step 1 (b): ImageButton with an image resource -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step 1: Image Button -> "
+                android:layout_marginEnd="8dp"/>
+
+            <ImageButton
+                android:id="@+id/imgBtnIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:src="@android:drawable/ic_menu_send"
+                android:contentDescription="Send icon button"
+                android:background="?attr/selectableItemBackgroundBorderless" />
+        </LinearLayout>
+
+        <!-- Step 1 (c): ToggleButton - ON/OFF switch -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step 1: Toggle Button -> "
+                android:layout_marginEnd="8dp"/>
+
+            <ToggleButton
+                android:id="@+id/tglBtnSwitch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textOff="OFF Switch"
+                android:textOn="ON Switch"
+                android:checked="false"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
